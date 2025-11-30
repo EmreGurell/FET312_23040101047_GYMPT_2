@@ -1,0 +1,71 @@
+{"source":"Kırmızı Et","relation":"ICERIR","target":"Hem Demiri","context":"Emilimi en yüksek demir formudur. (TÜBER sf.20)"}
+{"source":"Yumurta","relation":"ICERIR","target":"Yüksek Biyolojik Değerli Protein","context":"Protein kalitesi en yüksek besindir. (TÜBER sf.21)"}
+{"source":"Balık","relation":"ICERIR","target":"Omega-3","context":"Kalp damar sağlığı ve beyin gelişimi için elzemdir. (TÜBER sf.20)"}
+{"source":"C Vitamini","relation":"ARTIRIR","target":"Demir Emilimi","context":"Bitkisel demir kaynaklarının emilimini artırır. (TÜBER sf.22)"}
+{"source":"Çay","relation":"AZALTIR","target":"Demir Emilimi","context":"Tanenler demir emilimini engeller. (TÜBER sf.162)"}
+{"source":"Kuru Baklagiller","relation":"ICERIR","target":"Posa","context":"Kan şekerini dengeler ve bağırsak çalışmasını düzenler. (TÜBER sf.22)"}
+{"source":"Süt","relation":"ICERIR","target":"Kalsiyum","context":"Kemik sağlığı için temel mineraldir. (TÜBER sf.19)"}
+{"source":"D Vitamini","relation":"GEREKLIDIR","target":"Kalsiyum Emilimi","context":"Kalsiyumun kemiklere yerleşmesi için gereklidir. (TÜBER sf.77)"}
+{"source":"Portakal","relation":"ICERIR","target":"C Vitamini","context":"Zengin C vitamini kaynağıdır."}
+{"source":"Portakal","relation":"ARTIRIR","target":"Demir Emilimi","context":"İçerdiği C vitamini sayesinde."}
+{"source":"Ispanak","relation":"ICERIR","target":"Demir (Bitkisel)","context":"Bitkisel demir kaynağıdır, C vitamini ile tüketilmelidir."}
+{"source":"Hindi Eti","relation":"ICERIR","target":"Yüksek Protein","context":"Yağ oranı düşük, kaliteli protein kaynağıdır. (TÜBER sf.20)"}
+{"source":"Kırmızı Et","relation":"ICERIR","target":"B12 Vitamini","context":"Sinir sistemi ve kan yapımı için gereklidir. (TÜBER sf.19)"}
+{"source":"Balık","relation":"ICERIR","target":"D Vitamini","context":"Doğal D vitamini kaynaklarından biridir. (TÜBER sf.77)"}
+{"source":"Balık","relation":"ICERIR","target":"İyot","context":"Tiroid fonksiyonları için önemlidir. (TÜBER sf.23)"}
+{"source":"Tavuk","relation":"ICERIR","target":"Protein","context":"Kas dokusunun onarımında kullanılır."}
+{"source":"Yumurta","relation":"ICERIR","target":"Kolesterol","context":"Vücut hormon sentezi için gereklidir."}
+{"source":"Yumurta","relation":"ARTIRIR","target":"Tokluk Hissi","context":"Yüksek biyoyararlanımlı protein içerdiği için uzun süre tok tutar."}
+{"source":"Brokoli","relation":"ICERIR","target":"C Vitamini","context":"Güçlü antioksidan içerir. (TÜBER sf.22)"}
+{"source":"Brokoli","relation":"ICERIR","target":"K Vitamini","context":"Kan pıhtılaşması için gereklidir. (TÜBER sf.19)"}
+{"source":"Havuç","relation":"ICERIR","target":"A Vitamini","context":"Görme sağlığı için gereklidir. (TÜBER sf.19)"}
+{"source":"Domates","relation":"ICERIR","target":"Likopen","context":"Güçlü bir antioksidandır. (TÜBER sf.22)"}
+{"source":"Ispanak","relation":"ICERIR","target":"Folat","context":"Hücre bölünmesi için önemlidir. (TÜBER sf.22)"}
+{"source":"Kuru Baklagiller","relation":"ICERIR","target":"Bitkisel Protein","context":"Ekonomik ve sürdürülebilir protein kaynağıdır."}
+{"source":"Kuru Baklagiller","relation":"AZALTIR","target":"Kan Şekeri Dalgalanması","context":"Yüksek posa içeriği sayesinde kan şekerini dengeler."}
+{"source":"Patates","relation":"ICERIR","target":"Potasyum","context":"Kas ve sinir iletiminde görevlidir. (TÜBER sf.23)"}
+{"source":"Kırmızı Biber","relation":"ICERIR","target":"C Vitamini","context":"C vitamini bakımından zengindir."}
+{"source":"Çilek","relation":"ICERIR","target":"Antioksidan","context":"Serbest radikal hasarına karşı korur."}
+{"source":"Muz","relation":"ICERIR","target":"Potasyum","context":"Kas fonksiyonları için gereklidir. (TÜBER sf.23)"}
+{"source":"Muz","relation":"ARTIRIR","target":"Enerji Seviyesi","context":"Doğal şekerler ve karbonhidrat içerir."}
+{"source":"Elma","relation":"ICERIR","target":"Lif","context":"Sindirim sistemini destekler. (TÜBER sf.22)"}
+{"source":"Elma","relation":"AZALTIR","target":"Açlık Hissi","context":"Lif içeriği sayesinde uzun süre tok tutar."}
+{"source":"Üzüm","relation":"ICERIR","target":"Resveratrol","context":"Kalp sağlığını destekleyen antioksidan içerir."}
+{"source":"Avokado","relation":"ICERIR","target":"Sağlıklı Yağlar","context":"Tekli doymamış yağ açısından zengindir."}
+{"source":"Avokado","relation":"AZALTIR","target":"Kötü Kolesterol","context":"LDL seviyesini düşürmeye yardımcı olabilir."}
+{"source":"Yulaf","relation":"ICERIR","target":"Beta Glukan","context":"Kolesterol düşürmeye yardımcı olur. (TÜBER sf.22)"}
+{"source":"Yulaf","relation":"AZALTIR","target":"LDL Kolesterol","context":"Çözünür posa etkisiyle kolesterolü azaltır."}
+{"source":"Tam Buğday","relation":"ICERIR","target":"B Vitamini Kompleksi","context":"Enerji metabolizması için gereklidir. (TÜBER sf.21)"}
+{"source":"Pirinç","relation":"ICERIR","target":"Karbonhidrat","context":"Hızlı enerji sağlar."}
+{"source":"Bulgur","relation":"ICERIR","target":"Lif","context":"Sindirim sağlığını destekler."}
+{"source":"Yoğurt","relation":"ICERIR","target":"Probiyotik","context":"Bağırsak florasını düzenler."}
+{"source":"Süt","relation":"ICERIR","target":"Protein","context":"Kazein ve whey içerir."}
+{"source":"Peynir","relation":"ICERIR","target":"Kalsiyum","context":"Kemik ve diş sağlığı için gereklidir. (TÜBER sf.19)"}
+{"source":"D Vitamini","relation":"ARTIRIR","target":"Kalsiyum Emilimi","context":"Kalsiyum emilimini destekler. (TÜBER sf.77)"}
+{"source":"Süt","relation":"GEREKLIDIR","target":"Çocuk Büyümesi","context":"Protein, kalsiyum ve B12 içerir."}
+{"source":"Zeytinyağı","relation":"ICERIR","target":"Tekli Doymamış Yağ","context":"Kalp sağlığını destekler."}
+{"source":"Zeytinyağı","relation":"AZALTIR","target":"İltihap","context":"Polifenoller antiinflamatuardır."}
+{"source":"Ceviz","relation":"ICERIR","target":"Omega-3","context":"Bitkisel omega-3 kaynağıdır."}
+{"source":"Badem","relation":"ICERIR","target":"E Vitamini","context":"Güçlü antioksidan içerir. (TÜBER sf.19)"}
+{"source":"Limon Suyu","relation":"ARTIRIR","target":"Demir Emilimi","context":"C vitamini içerdiği için demir emilimini artırır."}
+{"source":"Soğan","relation":"ARTIRIR","target":"Demir Emilimi","context":"Bitkisel demirin biyoyararlanımını artırabilir."}
+{"source":"Süt","relation":"AZALTIR","target":"Demir Emilimi","context":"Kalsiyum demir emilimini baskılar. (TÜBER sf.162)"}
+{"source":"Kahve","relation":"AZALTIR","target":"Demir Emilimi","context":"Tanen içerdiği için emilimi düşürür. (TÜBER sf.162)"}
+{"source":"Tahıllar","relation":"AZALTIR","target":"Demir Emilimi","context":"Fitik asit demirin emilimini azaltır. (TÜBER sf.22)"}
+{"source":"Demir Eksikliği","relation":"NEDEN_OLUR","target":"Anemi","context":"Hemoglobin üretimi azalır. (TÜBER sf.19)"}
+{"source":"Kalsiyum Eksikliği","relation":"NEDEN_OLUR","target":"Kemik Erimesi","context":"Kemik mineral yoğunluğu düşer. (TÜBER sf.19)"}
+{"source":"D Vitamini Eksikliği","relation":"NEDEN_OLUR","target":"Raşitizm","context":"Çocuklarda kemik gelişimi bozulur. (TÜBER sf.77)"}
+{"source":"B12 Eksikliği","relation":"NEDEN_OLUR","target":"Sinir Hasarı","context":"Sinir iletimi bozulur. (TÜBER sf.19)"}
+
+--- TÜRETİLMİŞ VERİLER ---
+
+{"source":"C Vitamini","relation":"ARTIRIR","target":"Bağışıklık","context":"Güçlü antioksidan etkisi sayesinde bağışıklık fonksiyonlarını destekler."}
+{"source":"Omega-3","relation":"AZALTIR","target":"İltihap","context":"EPA ve DHA antiinflamatuardır."}
+{"source":"Probiyotik","relation":"ARTIRIR","target":"Bağırsak Sağlığı","context":"Mikrobiyotayı düzenler."}
+{"source":"Lif","relation":"AZALTIR","target":"Kabızlık","context":"Dışkı hacmini artırır ve bağırsak hareketini destekler."}
+{"source":"Protein","relation":"ARTIRIR","target":"Kas Kütlesi","context":"Kas sentezi için gereklidir."}
+{"source":"A Vitamini","relation":"ARTIRIR","target":"Göz Sağlığı","context":"Retina fonksiyonları için gereklidir."}
+{"source":"K Vitamini","relation":"GEREKLIDIR","target":"Kan Pıhtılaşması","context":"Pıhtılaşma faktörlerinin sentezinde rol oynar."}
+{"source":"B12 Vitamini","relation":"GEREKLIDIR","target":"Sinir Sistemi","context":"Miyelin sentezi için gereklidir."}
+{"source":"Omega-3","relation":"ARTIRIR","target":"Beyin Fonksiyonları","context":"Nöronal iletiyi destekler."}
+{"source":"Potasyum","relation":"AZALTIR","target":"Kas Krampları","context":"Kas fonksiyonunu düzenler."}
